@@ -1,0 +1,6 @@
+5
+20
+50
+atrás
+lento
+adelante
